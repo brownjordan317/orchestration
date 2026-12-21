@@ -1,0 +1,87 @@
+{
+  "Accessibility": {
+    "Hands": "Both",
+    "Contact": "Thumb to tip",
+    "Reach": "Full",
+    "Arm supported": false,
+    "Tremor": false,
+    "Dead zone": 0,
+    "Left smoothing": 0,
+    "Right smoothing": 0,
+    "Contact tolerance": 0,
+    "Axis": "Free",
+    "Click guard": 0,
+    "Edge speed": 0,
+    "Snap radius": 0,
+    "Sticky drag": false,
+    "Magnifier": false,
+    "Text scale": 100,
+    "Large targets": false,
+    "High contrast": false,
+    "Color safe": false,
+    "Reduced motion": false,
+    "Simple view": false,
+    "Feedback": "Speech",
+    "Chime": "Bell",
+    "Emergency key": false,
+    "Mouse override": true,
+    "Reconnect": true,
+    "Hold limit": 30,
+    "Pointer source": "Hand",
+    "Head gain": 5,
+    "Smile": "Off",
+    "Switch": "Off",
+    "Switch action": "Left click",
+    "Switch scanning": false,
+    "Scan interval": 1600,
+    "Voice": "Off",
+    "Voice model": "/Users/risllab/Documents/GitHub/hand_control_ui/assets/voice/vosk-model-small-en-us-0.15",
+    "Ignored fingers": []
+  },
+  "Both hands": {
+    "Left thumb to index + Right thumb to index": "Scroll",
+    "Left thumb to middle + Right thumb to middle": "Zoom and rotate"
+  },
+  "Comfort": {
+    "Slow movement multiplier": 0.55,
+    "Fast movement multiplier": 1.7,
+    "Smoothing milliseconds": 24,
+    "Prediction milliseconds": 9,
+    "Minimum hand confidence": 0.65,
+    "Swipe distance in palm lengths": 1.25,
+    "Finger extension threshold": 0.1,
+    "Finger hysteresis": 0.05,
+    "Occlusion grace milliseconds": 250,
+    "Pinch contact": 0.28,
+    "Pinch release": 0.43
+  },
+  "Cursor hand": "Right",
+  "Finger modifiers": {
+    "middle": "shift"
+  },
+  "Left hand": {
+    "Thumb to index": "Left click",
+    "Thumb to middle": "Right click",
+    "Thumb to pinky": "Media wheel",
+    "Thumb to ring": "Middle click"
+  },
+  "Mac swipes": {
+    "3 fingers down": "App Exposé",
+    "3 fingers left": "Next Space",
+    "3 fingers right": "Previous Space",
+    "3 fingers up": "Mission Control"
+  },
+  "Pointer poses": {
+    "Move pointer": "Index only",
+    "Reposition": "Disabled"
+  },
+  "Swipes": {
+    "2 fingers left": "Back",
+    "2 fingers right": "Forward",
+    "3 fingers left": "Previous window",
+    "3 fingers right": "Next window",
+    "4 fingers down": "Show desktop",
+    "4 fingers left": "Previous app",
+    "4 fingers right": "Next app"
+  }
+}

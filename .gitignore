@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.native/
+hand.task
+recordings/
+config/.history/
+config/.pause
+assets/voice/
+config/.switch
